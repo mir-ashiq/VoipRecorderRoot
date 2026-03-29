@@ -1,0 +1,74 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/capture/UplinkAudioCapturer.kt:86:9 Expecting a top level declaration
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/capture/UplinkAudioCapturer.kt:86:20 Expecting a top level declaration
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/capture/UplinkAudioCapturer.kt:86:22 Expecting a top level declaration
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/capture/UplinkAudioCapturer.kt:87:5 Expecting a top level declaration
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/capture/UplinkAudioCapturer.kt:88:1 Expecting a top level declaration
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/service/RecordingService.kt:41:26 Unresolved reference: applyRetentionPolicy
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:63:19 Expecting ')'
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:63:19 Unexpected tokens (use ';' to separate expressions on the same line)
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:76:6 Expecting 'catch' or 'finally'
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:160:14 Unexpected tokens (use ';' to separate expressions on the same line)
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:163:2 Missing '}
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:35:19 Unresolved reference: getOrCreateKey
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:37:16 Overload resolution ambiguity: 
+public final fun init(p0: Int, p1: Key!): Unit defined in javax.crypto.Cipher
+public final fun init(p0: Int, p1: Certificate!): Unit defined in javax.crypto.Cipher
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:63:11 Unresolved reference: catch
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:63:18 Unresolved reference: e
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:64:19 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:64:75 Unresolved reference: e
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:66:19 Unresolved reference: e
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:72:19 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:74:15 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:79:19 Unresolved reference: getOrCreateKey
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:113:19 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:132:5 Modifier 'private' is not applicable to 'local function'
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:137:23 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:141:19 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:155:19 Unresolved reference: TAG
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:160:5 Unresolved reference: companion
+e: file:///C:/Users/spike/VoipRecorderRoot/app/src/main/java/com/voiprecorderroot/storage/SecureRecordingStore.kt:161:17 Const 'val' are only allowed on top level, in named objects, or in companion objects
+
+[Incubating] Problems report is available at: file:///C:/Users/spike/VoipRecorderRoot/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 5s
+17 actionable tasks: 2 executed, 15 up-to-date

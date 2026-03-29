@@ -1,0 +1,6 @@
+# ninja log v5
+12	1231	7964735113947080	CMakeFiles/voip_downlink_capture.dir/src/jni_wrapper.cpp.o	e7f54c3b519ecfb8
+0	1622	7964735117770058	CMakeFiles/voip_downlink_capture.dir/src/audio_capturer.cpp.o	1b4d21252852a66a
+1623	1868	7964735120292829	C:/Users/spike/VoipRecorderRoot/app/build/intermediates/cxx/Release/454x3821/obj/armeabi-v7a/libvoip_downlink_capture.so	63595af82a3afee4
+14	2857	7964736737128859	CMakeFiles/voip_downlink_capture.dir/src/audio_capturer.cpp.o	1b4d21252852a66a
+2858	3129	7964736739894801	C:/Users/spike/VoipRecorderRoot/app/build/intermediates/cxx/Release/454x3821/obj/armeabi-v7a/libvoip_downlink_capture.so	63595af82a3afee4
